@@ -10,19 +10,15 @@ You work the night shift in a haunted pawn shop, and everything nobody came back
 - Play alone, or with a second player on the same network
 - Keyboard or controller
 
-It is free and still being worked on.
+The game is still being worked on.
 
-## Download
+## Play it
 
-**Windows:** [download](https://github.com/Itayyyyyyy/unredeemed-game/releases/latest/download/Unredeemed-Windows.zip), right-click the zip, Extract All, open Unredeemed.exe. If Windows says it protected your PC: More info, then Run anyway.
-
-**Mac:** [download](https://github.com/Itayyyyyyy/unredeemed-game/releases/latest/download/Unredeemed-Mac.zip). The first time, macOS will refuse to open it. Go to System Settings, Privacy & Security, scroll down and press Open Anyway.
-
-These warnings appear because the game is not signed with a paid developer certificate. The game tells you when there is a new version and updates itself.
+Get the free demo, with the first map, or the full game for $5 on [itch.io](https://itayyyyyyy.itch.io/unredeemed). Windows and Mac.
 
 ## We need testers
 
-Play one or two rounds, then [tell us how it went](https://github.com/Itayyyyyyy/unredeemed-game/issues/new?template=feedback.yml). Honest beats polite. "I got bored after four minutes" is exactly what we need.
+Testers get the full game for free. Leave a comment on the [itch.io page](https://itayyyyyyy.itch.io/unredeemed) and ask for a key. Play one or two rounds, then [tell us how it went](https://github.com/Itayyyyyyy/unredeemed-game/issues/new?template=feedback.yml). Honest beats polite. "I got bored after four minutes" is exactly what we need.
 
 | | |
 |---|---|
