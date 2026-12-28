@@ -1,0 +1,25 @@
+name: I played it
+description: Tell us how it went. One answer is enough, short is fine.
+title: "Feedback: "
+body:
+  - type: input
+    id: computer
+    attributes:
+      label: What did you play on?
+      placeholder: Windows 11, RTX 3050
+  - type: input
+    id: survived
+    attributes:
+      label: How long did you survive, and on how many tries?
+  - type: textarea
+    id: confusing
+    attributes:
+      label: What was confusing in the first five minutes?
+  - type: textarea
+    id: boring
+    attributes:
+      label: When did you want to stop playing, and why?
+  - type: textarea
+    id: broken
+    attributes:
+      label: Did anything break, stutter or look wrong?
