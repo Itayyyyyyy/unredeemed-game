@@ -24,5 +24,3 @@ Testers get the full game for free. Leave a comment on the [itch.io page](https:
 |---|---|
 | ![Harbour](pictures/Harbour.jpg) | ![Hospital](pictures/Hospital.jpg) |
 | ![Pawn shop](pictures/Pawn.jpg) | ![Manor](pictures/Manor.jpg) |
-
-Made with a lot of AI help, including code, art, voices and sound.
